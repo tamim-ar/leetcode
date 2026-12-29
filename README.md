@@ -5,17 +5,17 @@
   
   ---
   
-  ![LeetCode Progress](https://img.shields.io/badge/Solved-877%2F4096%20(21.41%25)-323232?style=flat-square&logo=leetcode)
+  ![LeetCode Progress](https://img.shields.io/badge/Solved-929%2F4096%20(22.68%25)-323232?style=flat-square&logo=leetcode)
   <br/>
-  ![Python](https://img.shields.io/badge/Python%203-813%20solutions-60A4FB?style=flat-square&logo=python)
-  ![Java](https://img.shields.io/badge/Java-110%20solutions-4298E2?style=flat-square&logo=java)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-31%20solutions-3178C6?style=flat-square&logo=typescript)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-1%20solutions-F7DF1E?style=flat-square&logo=javascript)
+  ![Python](https://img.shields.io/badge/Python%203-865%20solutions-60A4FB?style=flat-square&logo=python)
+  ![Java](https://img.shields.io/badge/Java-162%20solutions-4298E2?style=flat-square&logo=java)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-83%20solutions-3178C6?style=flat-square&logo=typescript)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-12%20solutions-F7DF1E?style=flat-square&logo=javascript)
   <br/>
-  ![C++](https://img.shields.io/badge/C%2B%2B23-113%20solutions-00599C?style=flat-square&logo=cplusplus)
-  ![C](https://img.shields.io/badge/C-0%20solutions-555555?style=flat-square&logo=c)
-  ![C#](https://img.shields.io/badge/C%23-0%20solutions-9B4F96?style=flat-square&logo=csharp)
-  ![PHP](https://img.shields.io/badge/PHP-0%20solutions-777BB4?style=flat-square&logo=php)
+  ![C++](https://img.shields.io/badge/C%2B%2B23-165%20solutions-00599C?style=flat-square&logo=cplusplus)
+  ![C](https://img.shields.io/badge/C-2%20solutions-555555?style=flat-square&logo=c)
+  ![C#](https://img.shields.io/badge/C%23-6%20solutions-9B4F96?style=flat-square&logo=csharp)
+  ![PHP](https://img.shields.io/badge/PHP-2%20solutions-777BB4?style=flat-square&logo=php)
   ![MySQL](https://img.shields.io/badge/MySQL-32%20solutions-BAE6FD?style=flat-square&logo=mysql)
   
   ---
